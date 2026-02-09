@@ -1,0 +1,122 @@
+body{
+margin:0;
+font-family:sans-serif;
+text-align:center;
+background:linear-gradient(135deg,#e12368,#ffc8dd);
+overflow:hidden;
+}
+
+.center{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+input{
+padding:10px;
+font-size:16px;
+border-radius:8px;
+border:none;
+}
+
+button{
+padding:12px 22px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+}
+
+#yesBtn{background:#ef3a49;color:white;}
+#noBtn{background:black;color:white;position:absolute;}
+
+.popup{
+display:none;
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:5;
+}
+
+/* RESTORED LETTER STYLE */
+.letterBox{
+background:linear-gradient(135deg,#379cce,#cceeff);
+padding:20px;
+border-radius:15px;
+max-width:350px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+#letterText{
+white-space:pre-line;
+line-height:1.6;
+color:black;
+}
+
+.memoryBox{
+background:white;
+padding:20px;
+border-radius:15px;
+}
+
+.gallery{
+display:flex;
+gap:10px;
+}
+
+.gallery img{
+width:90px;
+height:120px;
+object-fit:cover;
+border-radius:10px;
+}
+
+#celebration{
+background:linear-gradient(135deg,#ff4d6d,#ff8fab,#ffc2d1);
+color:white;
+}
+
+.yesText{
+font-size:42px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+
+#confetti span{
+position:absolute;
+width:8px;height:14px;
+top:-10px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh) rotate(360deg);}
+}
+
+.loveText{
+position:absolute;
+color:white;
+font-size:22px;
+animation:up 4s linear infinite;
+}
+
+@keyframes up{
+to{transform:translateY(-120vh);opacity:0;}
+}
+
+#fireworks{
+position:fixed;
+top:0;left:0;
+pointer-events:none;
+}
