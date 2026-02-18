@@ -5,13 +5,13 @@ function start(){
  let input=document.getElementById("nameInput").value.trim();
  let text=document.getElementById("loadingText");
 
- if(input.toLowerCase()!=="munu"){
+ if(input.toLowerCase()!=="love"){
    text.innerText="❌ Invalid name!";
    text.style.color="black";
    return;
  }
 
- userName="Munu";
+ userName="love";
  let c=1;
 
  let t=setInterval(()=>{
@@ -140,3 +140,4 @@ function startLoveFloat(){
   setTimeout(()=>d.remove(),4000);
  },800);
 }
+
